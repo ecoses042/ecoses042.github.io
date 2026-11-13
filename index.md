@@ -25,23 +25,23 @@ His lifelong research objective is to make NLP **reliable** by **evaluating eval
 
 <hr>
 
-* **[Same Judgment, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation](https://openreview.net/forum?id=gaN1la8XoF)**<br>
+* **Same Judgment, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation**<br>
   [Doyun Kim](https://openreview.net/profile?id=~DOYUN_KIM3), [Chanwoo Kim](https://openreview.net/profile?id=~Chanwoo_Kim12), [Jiwoo Kum](https://openreview.net/profile?id=~Jiwoo_Kum1), [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
   *Findings of EACL 2027*.
 
-* **[Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges](https://openreview.net/forum?id=pM1ZHFCJsJ)**<br>
+* **Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges**<br>
   [Chanwoo Kim](https://openreview.net/profile?id=~Chanwoo_Kim12), [Doyun Kim](https://openreview.net/profile?id=~DOYUN_KIM3), [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), [Sihyeon Lee](https://openreview.net/profile?id=~Sihyeon_Lee3), [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
   *Findings of EACL 2027*.
 
-* **Structured but Silent: Probing Capability Requirements in LLM Hidden States**<br>
+* **[Structured but Silent: Probing Capability Requirements in LLM Hidden States](https://aclanthology.org/2026.findings-aacl.168/)**<br>
   [Kyojun Choo](https://openreview.net/profile?id=%7EChooKyoJun1), [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), Yunju Kang, [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
   *Findings of AACL-IJCNLP 2026*.
 
-* **Beyond Consensus: Downward Bias and Role Asymmetry in Multi-Agent LLM Judges for Subjective Evaluation**<br>
+* **[Beyond Consensus: Downward Bias and Role Asymmetry in Multi-Agent LLM Judges for Subjective Evaluation](https://aclanthology.org/2026.findings-emnlp.243/)**<br>
   [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), [Chanwoo Kim](https://openreview.net/profile?id=~Chanwoo_Kim12), [Sugyeong Eo](https://openreview.net/profile?id=~Sugyeong_Eo1), [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
   *Findings of EMNLP 2026*, published August 21, 2026.
 
-* **Auditing MCQA Benchmarks through Probability Landscapes**<br>
+* **[Auditing MCQA Benchmarks through Probability Landscapes](https://aclanthology.org/2026.emnlp-main.343/)**<br>
   [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
   *EMNLP 2026 Main Conference*, published August 21, 2026.
 
