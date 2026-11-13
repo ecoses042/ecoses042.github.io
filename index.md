@@ -25,6 +25,14 @@ His lifelong research objective is to make NLP **reliable** by **evaluating eval
 
 <hr>
 
+* **[Same Judgment, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation](https://openreview.net/forum?id=gaN1la8XoF)**<br>
+  [Doyun Kim](https://openreview.net/profile?id=~DOYUN_KIM3), [Chanwoo Kim](https://openreview.net/profile?id=~Chanwoo_Kim12), [Jiwoo Kum](https://openreview.net/profile?id=~Jiwoo_Kum1), [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
+  *Findings of EACL 2027*.
+
+* **[Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges](https://openreview.net/forum?id=pM1ZHFCJsJ)**<br>
+  [Chanwoo Kim](https://openreview.net/profile?id=~Chanwoo_Kim12), [Doyun Kim](https://openreview.net/profile?id=~DOYUN_KIM3), [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), [Sihyeon Lee](https://openreview.net/profile?id=~Sihyeon_Lee3), [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
+  *Findings of EACL 2027*.
+
 * **Structured but Silent: Probing Capability Requirements in LLM Hidden States**<br>
   [Kyojun Choo](https://openreview.net/profile?id=%7EChooKyoJun1), [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), Yunju Kang, [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
   *Findings of AACL-IJCNLP 2026*.
