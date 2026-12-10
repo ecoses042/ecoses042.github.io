@@ -76,11 +76,11 @@ His lifelong research objective is to make NLP **reliable** by **evaluating eval
 
 ## Awards
 
-* **Outstanding Paper Presentation Award**, HCLT 2026<br>
-  *다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단*
-
 * **Outstanding Paper Award**, HCLT 2026<br>
   *오답의 의미적 타당성 제거를 통한 LLM 벤치마크 결함 문항 식별*
+
+* **Outstanding Paper Presentation Award** (as co-author), HCLT 2026<br>
+  *다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단*
 
 ## Patents
 
