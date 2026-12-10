@@ -57,7 +57,7 @@ His lifelong research objective is to make NLP **reliable** by **evaluating eval
 * **다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단**<br>
   (Diagnosing Korean Reasoning Errors in Language Models Using Multi-Agent Debate)<br>
   Jiwoo Kum, [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), Chanwoo Kim, Sihyeon Lee, Doyun Kim, Chanjun Park<br>
-  *HCLT 2026*.
+  *HCLT 2026*. **Outstanding Paper Presentation Award**
 
 * **행동적 타당성 감사를 통한 리더보드 강건성 분석 연구**<br>
   (A Study on Leaderboard Robustness Analysis through Behavioral Validity Auditing)<br>
@@ -75,6 +75,9 @@ His lifelong research objective is to make NLP **reliable** by **evaluating eval
   *HCLT 2026*.
 
 ## Awards
+
+* **Outstanding Paper Presentation Award**, HCLT 2026<br>
+  *다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단*
 
 * **Outstanding Paper Award**, HCLT 2026<br>
   *오답의 의미적 타당성 제거를 통한 LLM 벤치마크 결함 문항 식별*
