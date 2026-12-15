@@ -104,7 +104,7 @@ His lifelong research objective is to make NLP **reliable** by **evaluating eval
 
 * **2027.03 - 2028.08 (Expected)**: M.S. in <a href="https://sw.ssu.ac.kr/">Software</a>, Soongsil University (Advisor: <a href="https://parkchanjun.github.io/">Prof. Chanjun Park</a>) <a class="affiliation-logo-link" href="https://ssu.ac.kr/" aria-label="Visit the Soongsil University website"><img class="affiliation-logo" src="images/soongsil.png" alt="Soongsil University logo"></a><br>
 * **2021.03 - 2027.02 (Expected)**: B.S. in <a href="https://sw.ssu.ac.kr/">Software</a>, Soongsil University (Advisor: <a href="https://parkchanjun.github.io/">Prof. Chanjun Park</a>) <a class="affiliation-logo-link" href="https://ssu.ac.kr/" aria-label="Visit the Soongsil University website"><img class="affiliation-logo" src="images/soongsil.png" alt="Soongsil University logo"></a><br>
-* **2022.01 - 2022.05, 2023.11 - 2024.05**: <a href="https://42seoul.kr/">École 42 Seoul</a><br>
+* **2022.01 - 2022.05, 2023.11 - 2024.05**: <a href="https://www.42network.org/campus/42-seoul/">École 42 Seoul</a><br>
 
 ## Work Experiences
 
