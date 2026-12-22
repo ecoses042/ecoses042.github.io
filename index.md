@@ -25,6 +25,10 @@ His lifelong research objective is to make NLP **reliable** by **evaluating eval
 
 <hr>
 
+* **BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns**<br>
+  [Giyoon Jang](https://openreview.net/profile?id=~Giyoon_Jang3), [Seonghyeon Cho](https://openreview.net/profile?id=~Seonghyeon_Cho1), [Doyun Kim](https://openreview.net/profile?id=~DOYUN_KIM3), [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), [Kyojun Choo](https://openreview.net/profile?id=%7EChooKyoJun1), [Jihun Song](https://openreview.net/profile?id=~Jihun_Song3), [Chailin Nam](https://openreview.net/profile?id=~Chailin_Nam1), [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
+  *EACL 2027 System Demonstrations*.
+
 * **[Same Judgment, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation](https://openreview.net/forum?id=gaN1la8XoF)**<br>
   [Doyun Kim](https://openreview.net/profile?id=~DOYUN_KIM3), [Chanwoo Kim](https://openreview.net/profile?id=~Chanwoo_Kim12), [Jiwoo Kum](https://openreview.net/profile?id=~Jiwoo_Kum1), [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), [Chanjun Park](https://openreview.net/profile?id=~Chanjun_Park1)<br>
   *Findings of EACL 2027*.
@@ -49,27 +53,27 @@ His lifelong research objective is to make NLP **reliable** by **evaluating eval
 
 <hr>
 
-* **오답의 의미적 타당성 제거를 통한 LLM 벤치마크 결함 문항 식별**<br>
+* **[오답의 의미적 타당성 제거를 통한 LLM 벤치마크 결함 문항 식별](https://koreascience.kr/article/CFKO202630139636975.pub)**<br>
   (Flagging Flawed Benchmark Items by Removing Semantic Plausibility of Distractors)<br>
   [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), Chanwoo Kim, Kyojun Choo, Eunseo Song, Giyoon Jang, Chailin Nam, Sihyeon Lee, Chanjun Park<br>
   *HCLT 2026*. **Outstanding Paper Award**
 
-* **다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단**<br>
+* **[다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단](https://koreascience.kr/article/CFKO202630050450570.pub)**<br>
   (Diagnosing Korean Reasoning Errors in Language Models Using Multi-Agent Debate)<br>
   Jiwoo Kum, [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), Chanwoo Kim, Sihyeon Lee, Doyun Kim, Chanjun Park<br>
   *HCLT 2026*. **Outstanding Paper Presentation Award**
 
-* **행동적 타당성 감사를 통한 리더보드 강건성 분석 연구**<br>
+* **[행동적 타당성 감사를 통한 리더보드 강건성 분석 연구](https://koreascience.kr/article/CFKO202630036036233.pub)**<br>
   (A Study on Leaderboard Robustness Analysis through Behavioral Validity Auditing)<br>
   Kyojun Choo, [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), Seonghyeon Cho, Giyoon Jang, Chailin Nam, Chanjun Park<br>
   *HCLT 2026*.
 
-* **대규모 언어 모델의 도구 호출에서의 이름 의존성 분석**<br>
+* **[대규모 언어 모델의 도구 호출에서의 이름 의존성 분석](https://koreascience.kr/article/CFKO202630139637401.pub)**<br>
   (Name Dependence in Large Language Model Tool Calling)<br>
   Chailin Nam, Seonghyeon Cho, Sihyeon Lee, Jiwoo Kum, [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), Eunseo Song, Chanjun Park<br>
   *HCLT 2026*.
 
-* **한국어 LLM Judge는 의미를 보존하는가? 척도와 응답 순서에 대한 표현 불변성 분석**<br>
+* **[한국어 LLM Judge는 의미를 보존하는가? 척도와 응답 순서에 대한 표현 불변성 분석](https://koreascience.kr/article/CFKO202630136038744.pub)**<br>
   (Do LLM Judges Preserve Meaning in Korean Evaluation? An Analysis of Representational Invariance in Scale Direction and Response Order)<br>
   Chanwoo Kim, Doyun Kim, [<u>Minsoo Song</u>](https://openreview.net/profile?id=~Minsoo_Song2), Sihyeon Lee, Jihun Song, Chanjun Park<br>
   *HCLT 2026*.
